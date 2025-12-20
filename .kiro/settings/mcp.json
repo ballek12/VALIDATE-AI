@@ -1,0 +1,18 @@
+{
+  "mcpServers": {
+    "supabase": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "mcp-remote",
+        "https://mcp.supabase.com/mcp?project_ref=xgeokkhtqgunjmnmbnza"
+      ],
+      "autoApprove": [
+        "apply_migration",
+        "list_tables",
+        "get_publishable_keys",
+        "generate_typescript_types"
+      ]
+    }
+  }
+}
