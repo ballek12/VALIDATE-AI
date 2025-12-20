@@ -3,7 +3,7 @@ import { buildPrompt, AnalysisType, PromptDetails } from './prompts';
 
 const PERPLEXITY_API_KEY = process.env.PERPLEXITY_API_KEY;
 const PERPLEXITY_API_URL = 'https://api.perplexity.ai/chat/completions';
-const FIRECRAWL_API_KEY = process.env.FIRECRAWL_API_KEY || "fc-ca38e6a2d0184baf804a120f573be870";
+const FIRECRAWL_API_KEY = process.env.FIRECRAWL_API_KEY;
 
 /**
  * Scrape une URL spécifique avec Firecrawl
